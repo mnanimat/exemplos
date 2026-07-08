@@ -81,3 +81,22 @@ As imagens incluídas são conceituais/demonstrativas para apresentação comerc
 ## Aviso usado nas páginas
 
 Aviso: são exemplos, não são sites reais.
+
+
+## Correção de imagens na Vercel
+
+Esta versão usa a pasta:
+
+```txt
+public/assets
+```
+
+E os arquivos HTML apontam para:
+
+```txt
+/assets/nome-da-imagem.png
+/assets/shared.css
+/assets/shared.js
+```
+
+Isso evita problema de caminho em páginas internas e evita confusão com assets renomeados no build do Vite.
